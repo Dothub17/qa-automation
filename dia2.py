@@ -12,15 +12,14 @@ print(resultado)
 #/////////////////////////////////////////////////Ejercicio 2
 def calificar(nota):
     if nota >= 9:
-        print("Excelente")
+        return "Excelente"
     elif nota >= 6:
-        print("Aprobado")
+        return "Aprobado"
     else:
-        print("Desaprobado")
-
-    return nota
+        return "Desaprobado"
 
 resultado =calificar(float(input("Ingrese el valor de la nota: ")))
+print(resultado)
 
 #/////////////////////////////////////////////////Ejercicio 3
 notas =[8,5,9,6,10,4]
@@ -56,12 +55,10 @@ def aprobar_materias(notas):
     prom  = (sum(notas)/len(notas))
     
     if prom >= 6:
-        calificacion="Aprobado Maestro!!"
+        estado="Aprobado"
     else:
-        calificacion ="Desaprobado"
-    return {calificacion, prom}
-# Creá una función "aprobar_materias(notas)" que reciba una LISTA de notas
-# y devuelva un diccionario con:
-    alumno={"promedio": [prom], "Estado":[calificacion]}
+        estado ="Desaprobado"
+    return {"promedio": prom, "estado": estado}
 
 print(aprobar_materias([8,7,9]))
+print(aprobar_materias([2,5,4]))
